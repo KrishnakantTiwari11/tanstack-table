@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Krishna Tiwari",
+    "email": "krishna.tiwari@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 2,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 3,
+    "name": "Priya Mehta",
+    "email": "priya.mehta@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 4,
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 5,
+    "name": "Neha Singh",
+    "email": "neha.singh@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Verma",
+    "email": "ananya.verma@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 7,
+    "name": "Vikram Malhotra",
+    "email": "vikram.malhotra@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 8,
+    "name": "Ishita Nair",
+    "email": "ishita.nair@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 9,
+    "name": "Arjun Iyer",
+    "email": "arjun.iyer@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 10,
+    "name": "Sanya Kapoor",
+    "email": "sanya.kapoor@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 11,
+    "name": "Rahul Choudhary",
+    "email": "rahul.choudhary@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 12,
+    "name": "Kavya Bansal",
+    "email": "kavya.bansal@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 13,
+    "name": "Devansh Jain",
+    "email": "devansh.jain@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 14,
+    "name": "Meera Saxena",
+    "email": "meera.saxena@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 15,
+    "name": "Aditya Reddy",
+    "email": "aditya.reddy@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 16,
+    "name": "Simran Kaur",
+    "email": "simran.kaur@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 17,
+    "name": "Kabir Joshi",
+    "email": "kabir.joshi@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 18,
+    "name": "Pooja Deshmukh",
+    "email": "pooja.deshmukh@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 19,
+    "name": "Manish Kumar",
+    "email": "manish.kumar@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 20,
+    "name": "Ritika Aggarwal",
+    "email": "ritika.aggarwal@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 21,
+    "name": "Arnav Patel",
+    "email": "arnav.patel@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 22,
+    "name": "Shreya Dubey",
+    "email": "shreya.dubey@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 23,
+    "name": "Nikhil Mishra",
+    "email": "nikhil.mishra@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 24,
+    "name": "Tanvi Chatterjee",
+    "email": "tanvi.chatterjee@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 25,
+    "name": "Harsh Vardhan",
+    "email": "harsh.vardhan@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 26,
+    "name": "Rhea Fernandes",
+    "email": "rhea.fernandes@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 27,
+    "name": "Siddharth Anand",
+    "email": "siddharth.anand@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 28,
+    "name": "Ira Menon",
+    "email": "ira.menon@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 29,
+    "name": "Yash Rathore",
+    "email": "yash.rathore@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 30,
+    "name": "Naina Arora",
+    "email": "naina.arora@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 31,
+    "name": "Parth Chopra",
+    "email": "parth.chopra@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 32,
+    "name": "Manya Gill",
+    "email": "manya.gill@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 33,
+    "name": "Varun Khanna",
+    "email": "varun.khanna@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 34,
+    "name": "Alisha D’Souza",
+    "email": "alisha.dsouza@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 35,
+    "name": "Karan Bajaj",
+    "email": "karan.bajaj@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 36,
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 37,
+    "name": "Rajat Ahuja",
+    "email": "rajat.ahuja@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 38,
+    "name": "Pallavi Ghosh",
+    "email": "pallavi.ghosh@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 39,
+    "name": "Mohit Sinha",
+    "email": "mohit.sinha@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 40,
+    "name": "Anjali Rawat",
+    "email": "anjali.rawat@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 41,
+    "name": "Rohit Sen",
+    "email": "rohit.sen@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 42,
+    "name": "Divya Pillai",
+    "email": "divya.pillai@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 43,
+    "name": "Abhishek Nanda",
+    "email": "abhishek.nanda@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 44,
+    "name": "Muskan Jaiswal",
+    "email": "muskan.jaiswal@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 45,
+    "name": "Deepak Yadav",
+    "email": "deepak.yadav@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 46,
+    "name": "Sakshi Raut",
+    "email": "sakshi.raut@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 47,
+    "name": "Akash Tripathi",
+    "email": "akash.tripathi@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 48,
+    "name": "Jahnavi Das",
+    "email": "jahnavi.das@example.com",
+    "gender": "female"
+  },
+  {
+    "id": 49,
+    "name": "Pranav Shetty",
+    "email": "pranav.shetty@example.com",
+    "gender": "male"
+  },
+  {
+    "id": 50,
+    "name": "Tanya Bhatt",
+    "email": "tanya.bhatt@example.com",
+    "gender": "female"
+  }
+]
